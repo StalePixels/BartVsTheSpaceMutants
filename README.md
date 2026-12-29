@@ -4,6 +4,18 @@ The Simpsons: Bart vs. the Space Mutants of 1991 for the 128K Spectrum, by Arc D
 
 Aliens want to build a machine, and they need things from Springfield for it. Only Bart sees them for what they are, with his X-ray specs. Take away or cover up what they need, level by level.
 
+<img src="docs/screenshots/fair.png" width="256" height="192" alt="Bart jumps over a ball at the fair"> <img src="docs/screenshots/street.png" width="256" height="192" alt="Bart in the street, with somebody who may be an alien"> <img src="docs/screenshots/museum.png" width="256" height="192" alt="Bart by the pictures in the museum">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Bart vs the Space Mutants Enhancer](https://spun.nextbestnetwork.com/catalogue/d4x1gi). On a Next with SPUN:
+
+```
+.spun get d4x1gi
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/d4x1gi/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/bart_vs_the_space_mutants](https://www.stalepixels.com/dev/spooge/bart_vs_the_space_mutants/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
