@@ -1,0 +1,4 @@
+../game/load.c
+../rules/tables.c
+../rules/list.c
+../rules/bart.c
